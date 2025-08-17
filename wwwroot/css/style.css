@@ -1,0 +1,17 @@
+﻿body {
+}
+*{
+    margin:0px;
+}
+header{
+height:200px;
+background-color:darkblue;
+}
+section{
+height:500px;
+background-color:gray;
+}
+footer{
+height:100px;
+background-color:darkblue;
+}
